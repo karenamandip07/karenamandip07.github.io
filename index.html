@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bhagirath Digital System</title>
-<meta name="claude:search" content="Website of a software maker with five Windows apps for shops, factories, HR, garages and family money. Visitors read about each app, compare monthly, yearly and lifetime prices, read app stories on a blog and send an enquiry on WhatsApp. Dark navy design with app screenshots, price table, steps, questions and a contact form.">
-<meta name="description" content="Windows software for Indian businesses: R.E ERP GST billing, M.K Factory Edition ERP, Bhagirath HR &amp; Payroll, Bhagirath Auto Electric and Personal Finance Manager. Works without internet. 15 days free.">
-<meta property="og:title" content="Bhagirath Digital System"><meta property="og:description" content="Windows software for Indian businesses: R.E ERP GST billing, M.K Factory Edition ERP, Bhagirath HR &amp; Payroll, Bhagirath Auto Electric and Personal Finance Manager. Works without internet. 15 days free."><meta property="og:type" content="website"><meta property="og:image" content="assets/share.jpg">
+<title>Bhagirath Digital System | Windows software for business</title>
+<meta name="claude:search" content="Home page of a software company website with five Windows apps for shops, factories, HR, garages and families. Clean white business layout with a navy app-screen collage, app cards, reasons to choose, four steps, blog stories, questions and a free-trial button that leads to a contact form.">
+<meta name="description" content="R.E ERP GST billing, M.K Factory Edition ERP, Bhagirath HR &amp; Payroll, Bhagirath Auto Electric and Personal Finance Manager. Works without internet. 15 days free.">
+<link rel="canonical" href="https://bhagirath-digital-system.netlify.app/">
+<meta property="og:title" content="Bhagirath Digital System | Windows software for business"><meta property="og:description" content="R.E ERP GST billing, M.K Factory Edition ERP, Bhagirath HR &amp; Payroll, Bhagirath Auto Electric and Personal Finance Manager. Works without internet. 15 days free."><meta property="og:type" content="website"><meta property="og:url" content="https://bhagirath-digital-system.netlify.app/"><meta property="og:image" content="https://bhagirath-digital-system.netlify.app/assets/share.jpg">
 <meta name="theme-color" content="#0f1d3a">
 <link rel="icon" href="assets/favicon-32.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,174 +12,80 @@
 <link rel="stylesheet" href="assets/site.css">
 </head><body>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html"><img src="assets/bds-icon-128.png" alt="" width="38" height="38"><span>Bhagirath Digital System<small>Software by Mandip Karena</small></span></a>
+<a class="brand" href="index.html"><img src="assets/bds-icon-128.png" alt="" width="40" height="40"><span>Bhagirath Digital System<small>Software by Mandip Karena</small></span></a>
 <button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
-<nav class="menu" id="menu"><a href="index.html#apps">Apps</a><a href="index.html#prices">Prices</a><a href="index.html#start">How to start</a><a href="blog/index.html">Blog</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact</a>
-<a class="btn y" data-wa="Hello, I want a free trial of your software." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free trial</a></nav>
+<nav class="menu" id="menu"><a href="index.html" aria-current=page>Home</a><a href="apps.html">Apps</a><a href="prices.html">Prices</a><a href="blog/index.html">Blog</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="btn y" href="contact.html?need=Free+trial">Free trial</a></nav>
 </div></header>
-
-<style>
-.hero{background:radial-gradient(1200px 500px at 85% 10%,#1d3a78 0,transparent 60%),var(--bg);padding-block:clamp(36px,6vw,80px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:34em}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
-.stack{position:relative;aspect-ratio:1.25}
-.stack img{position:absolute;width:78%;border-radius:14px;border:1px solid #ffffff26;box-shadow:0 24px 60px #000a}
-.stack img:nth-child(1){left:0;top:2%;transform:rotate(-4deg)}.stack img:nth-child(2){right:0;top:22%;transform:rotate(3deg)}.stack img:nth-child(3){left:10%;bottom:0;transform:rotate(-1deg)}
-.icons{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.icons img{width:44px;height:44px;border-radius:12px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stack{max-width:560px}}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.facts b{display:block;font-size:17px;margin-bottom:2px}
-.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:26px}
-.app{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:14px}
-.app .ah{display:flex;gap:14px;align-items:center}.app h3{margin:0}
-.app .chk{margin:0}.app .from{margin:auto 0 0;color:var(--mut)}.app .from b{color:#fff;font-size:20px}
-.app .acts{display:flex;gap:10px;flex-wrap:wrap}.app .btn{min-height:44px;padding:0 16px;font-size:15px}
-.ptab{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:16px}
-.ptab table{width:100%;border-collapse:collapse;min-width:520px}
-.ptab th,.ptab td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
-.ptab th{font-size:14px;color:var(--mut);font-weight:700}.ptab td{font-size:18px;font-weight:700}
-.ptab tr:last-child td{border-bottom:0}.pn{display:flex;align-items:center;gap:12px;font-size:16px}.pn img{border-radius:9px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px;counter-reset:s}
-.steps div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;counter-increment:s}
-.steps div::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--yel);color:#1b1300;font-weight:800;font-size:20px;margin-bottom:12px}
-.steps b{display:block;font-size:18px;margin-bottom:4px}
-.sts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:22px}
-.st{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:16px;padding:18px;text-decoration:none;color:var(--ink)}
-.st:hover{border-color:var(--c);color:var(--ink)}.st b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}.st .mut{font-size:14.5px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:700;padding:14px 0;font-size:17px}details p{color:var(--mut)}
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
-@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
-form#enq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-form#enq label{display:grid;gap:5px;font-weight:600;font-size:14.5px}form#enq .full{grid-column:1/-1}
-@media(max-width:520px){form#enq{grid-template-columns:minmax(0,1fr)}}
-input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#0f1d3a;border:1px solid var(--line);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
-textarea{min-height:90px;resize:vertical}
-#enq-pv{white-space:pre-wrap;background:#0f1d3a;border:1px dashed var(--line);border-radius:12px;padding:12px;font-size:14px;color:var(--mut);margin:0}
-</style>
 
 <section class="hero"><div class="wrap">
 <div>
-<div class="stripes" aria-hidden="true" style="margin-bottom:18px"><i></i><i></i><i></i><i></i></div>
+<span class="kick">Bhagirath Digital System · Windows software</span>
 <h1>Software for your shop, factory, workshop, office and home</h1>
-<p class="lead">Five Windows apps from Bhagirath Digital System: GST billing, factory ERP, HR &amp; payroll, garage job cards and family money. They work without internet, keep your data on your own computer, and every app is free for 15 days.</p>
-<div class="cta"><a class="btn y" data-wa="Hello, I want a free trial of your software." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Start a free trial on WhatsApp</a><a class="btn o" href="#apps">See the 5 apps</a></div>
-<p class="mut small">WhatsApp 94088 40971 · by Mandip Karena</p>
-<div class="icons"><img src="assets/icon-re.png" alt="R.E ERP" title="R.E ERP" width="44" height="44"><img src="assets/icon-mk.png" alt="M.K Factory Edition ERP" title="M.K Factory Edition ERP" width="44" height="44"><img src="assets/icon-hr.png" alt="Bhagirath HR &amp; Payroll" title="Bhagirath HR &amp; Payroll" width="44" height="44"><img src="assets/icon-bh.png" alt="Bhagirath Auto Electric" title="Bhagirath Auto Electric" width="44" height="44"><img src="assets/icon-pfm.png" alt="Personal Finance Manager" title="Personal Finance Manager" width="44" height="44"></div>
+<p class="lead">Five ready apps: GST billing, factory ERP, HR &amp; payroll, garage job cards and family money. Every app works without internet, keeps your data on your own computer and is free for 15 days.</p>
+<div class="btns" style="margin-top:26px"><a class="btn y" href="contact.html?need=Free+trial">Start your free trial</a><a class="btn o" href="apps.html">Explore the apps</a></div>
+<div class="ticks"><span><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>15 days free</span><span><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No internet needed</span><span><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Prices from ₹99 a month</span></div>
 </div>
-<div class="stack" aria-label="App screens"><img src="assets/screen-mk.jpg" alt="M.K Factory Edition ERP dashboard" width="964" height="556"><img src="assets/screen-re.jpg" alt="R.E ERP GST bill with UPI QR" width="964" height="556"><img src="assets/screen-pfm.jpg" alt="Personal Finance Manager home" width="964" height="556"></div>
+<div class="collage" aria-label="App screens"><img src="assets/screen-mk.jpg" alt="M.K Factory Edition ERP dashboard" width="964" height="556"><img src="assets/screen-re.jpg" alt="R.E ERP GST bill" width="964" height="556"><img src="assets/screen-pfm.jpg" alt="Personal Finance Manager home" width="964" height="556"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
 </div></section>
-
-<section class="band alt"><div class="wrap">
-<div class="facts">
-<div><b>Works without internet</b><span class="mut">Billing and records never stop when the line is down.</span></div>
-<div><b>Your data on your PC</b><span class="mut">Nothing is stored on our servers.</span></div>
-<div><b>GST ready</b><span class="mut">CGST, SGST, IGST, HSN and bills with a UPI QR.</span></div>
-<div><b>Automatic backups</b><span class="mut">Every day and when the app closes, also to Google Drive.</span></div>
-<div><b>Online updates</b><span class="mut">New versions install with one click. Your data stays.</span></div>
-<div><b>Help on WhatsApp</b><span class="mut">Ask us anything at 94088 40971.</span></div>
-</div>
+<section style="padding-block:8px"><div class="wrap"><div class="chips"><a class="chip" href="apps.html#re"><img src="assets/icon-re.png" alt="" width="44" height="44"><span><b>R.E ERP</b><small>GST billing for shops and traders</small></span></a><a class="chip" href="apps.html#mk"><img src="assets/icon-mk.png" alt="" width="44" height="44"><span><b>M.K Factory Edition ERP</b><small>ERP for factories: sales to payroll</small></span></a><a class="chip" href="apps.html#hr"><img src="assets/icon-hr.png" alt="" width="44" height="44"><span><b>Bhagirath HR &amp; Payroll</b><small>HR and payroll for any company</small></span></a><a class="chip" href="apps.html#bh"><img src="assets/icon-bh.png" alt="" width="44" height="44"><span><b>Bhagirath Auto Electric</b><small>Workshop software for auto electricians and garages</small></span></a><a class="chip" href="apps.html#pfm"><img src="assets/icon-pfm.png" alt="" width="44" height="44"><span><b>Personal Finance Manager</b><small>Money manager for you and your family</small></span></a></div></div></section>
+<section class="band"><div class="wrap">
+<div class="center" style="margin-bottom:34px"><span class="kick">Why businesses choose us</span><h2>Simple software that keeps working</h2><p class="lead">Made for Indian businesses and families, on the Windows computer you already have.</p></div>
+<div class="grid3"><div class="card feat"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 4.2-2.6M9 5.2A15 15 0 0 1 22 8.8M5 12.6a10 10 0 0 1 3.1-1.9M16 11a10 10 0 0 1 3 1.6M8.6 16.1a5 5 0 0 1 6.8 0M12 20h.01M3 3l18 18"/></svg></div><h3>Works without internet</h3><p>Billing, payroll and records keep working when the line is down.</p></div><div class="card feat"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></div><h3>Your data on your PC</h3><p>Everything stays on your own computer. Nothing is kept on our servers.</p></div><div class="card feat"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div><h3>GST ready</h3><p>CGST, SGST, IGST and HSN on every bill, with a UPI pay QR.</p></div><div class="card feat"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-1 9.5"/><path d="M12 12v8M9 15l3-3 3 3"/></svg></div><h3>Automatic backups</h3><p>A backup every day and when the app closes, with a copy in Google Drive if you like.</p></div><div class="card feat"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11A8 8 0 0 0 5.6 6.2L4 8M4 4v4h4M4 13a8 8 0 0 0 14.4 4.8L20 16M20 20v-4h-4"/></svg></div><h3>Online updates</h3><p>New versions install with one click. Your data stays as it is.</p></div><div class="card feat"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19a3 3 0 0 1-3 2h-3"/></svg></div><h3>Help when you need it</h3><p>Call us or send a message. We help you set up and keep going.</p></div></div>
 </div></section>
-
-<section class="band" id="apps"><div class="wrap">
-<h2>Five apps, one maker</h2>
-<p class="mut" style="max-width:46em">Pick the app for your work. Each one has its own story on our blog: who it is for, how a day goes with it and what it changes.</p>
-<div class="apps"><article class="app" style="--c:var(--re)">
-<div class="ah"><img class="ico" src="assets/icon-re.png" alt="" width="56" height="56"><div><h3>R.E ERP</h3><p class="mut" style="margin:0">GST billing for shops and traders</p></div></div>
-<img class="shot" src="assets/screen-re.jpg" alt="R.E ERP screen" width="964" height="556" loading="lazy">
-<ul class="chk"><li>GST sale and service bills with a UPI pay QR, on A4, A5 or a receipt roll</li><li>Quotations, purchase orders and sales returns</li><li>Stock with godowns, transfers and stock count</li><li>Udhaar (credit) and payments due, customer by customer</li><li>Cash, bank and UPI accounts, vouchers and day book</li></ul>
-<p class="from">from <b>₹499</b> a month · 15 days free</p>
-<div class="acts"><a class="btn y" data-wa="Hello, I want the free trial of R.E ERP." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free trial</a><a class="btn o" href="blog/re-erp-electrical-shop-billing.html">Read its story</a></div>
-</article><article class="app" style="--c:var(--mk)">
-<div class="ah"><img class="ico" src="assets/icon-mk.png" alt="" width="56" height="56"><div><h3>M.K Factory Edition ERP</h3><p class="mut" style="margin:0">ERP for factories: sales to payroll</p></div></div>
-<img class="shot" src="assets/screen-mk.jpg" alt="M.K Factory Edition ERP screen" width="964" height="556" loading="lazy">
-<ul class="chk"><li>Sales, GST invoices and purchase</li><li>Stores and stock, with branches and warehouses when you need them</li><li>Production and quality checks with Certificates of Analysis (COA)</li><li>HR, attendance and hiring, with resumes read into profiles</li><li>Payroll with salary structures, CTC and the Gujarat legal salary structure</li></ul>
-<p class="from">from <b>₹799</b> a month · 15 days free</p>
-<div class="acts"><a class="btn y" data-wa="Hello, I want the free trial of M.K Factory Edition ERP." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free trial</a><a class="btn o" href="blog/mk-factory-edition-erp-for-factories.html">Read its story</a></div>
-</article><article class="app" style="--c:var(--hr)">
-<div class="ah"><img class="ico" src="assets/icon-hr.png" alt="" width="56" height="56"><div><h3>Bhagirath HR &amp; Payroll</h3><p class="mut" style="margin:0">HR and payroll for any company</p></div></div>
-<img class="shot" src="assets/screen-hr.jpg" alt="Bhagirath HR &amp; Payroll screen" width="964" height="556" loading="lazy">
-<ul class="chk"><li>Employees, attendance, punch log, leave and holidays</li><li>Hiring: upload resumes, read them into profiles by department</li><li>Payroll runs with a payroll date, and payslips</li><li>Salary structures, CTC, revisions and appraisal letters</li><li>Advances, loans and deductions</li></ul>
-<p class="from">from <b>₹599</b> a month · 15 days free</p>
-<div class="acts"><a class="btn y" data-wa="Hello, I want the free trial of Bhagirath HR &amp; Payroll." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free trial</a><a class="btn o" href="blog/bhagirath-hr-payroll-software.html">Read its story</a></div>
-</article><article class="app" style="--c:var(--bh)">
-<div class="ah"><img class="ico" src="assets/icon-bh.png" alt="" width="56" height="56"><div><h3>Bhagirath Auto Electric</h3><p class="mut" style="margin:0">Workshop software for auto electricians and garages</p></div></div>
-<img class="shot" src="assets/screen-bh.jpg" alt="Bhagirath Auto Electric screen" width="964" height="556" loading="lazy">
-<ul class="chk"><li>Job cards with one-tap complaints, and estimates</li><li>GST bills in 10 layouts with a UPI pay QR</li><li>Customers and vehicles, with the full history of each vehicle</li><li>Stock and services, purchases and stock count</li><li>Warranty, reminders and a fault code library</li></ul>
-<p class="from">from <b>₹399</b> a month · 15 days free</p>
-<div class="acts"><a class="btn y" data-wa="Hello, I want the free trial of Bhagirath Auto Electric." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free trial</a><a class="btn o" href="blog/bhagirath-auto-electric-garage-software.html">Read its story</a></div>
-</article><article class="app" style="--c:var(--pfm)">
-<div class="ah"><img class="ico" src="assets/icon-pfm.png" alt="" width="56" height="56"><div><h3>Personal Finance Manager</h3><p class="mut" style="margin:0">Money manager for you and your family</p></div></div>
-<img class="shot" src="assets/screen-pfm.jpg" alt="Personal Finance Manager screen" width="964" height="556" loading="lazy">
-<ul class="chk"><li>Income, expenses and transfers between your accounts</li><li>Banks, cards, wallets and cash, each with a statement</li><li>Read a bank statement PDF into entries</li><li>Budgets, bills and subscriptions</li><li>Loans, EMIs and money lent to family</li></ul>
-<p class="from">from <b>₹99</b> a month · 15 days free</p>
-<div class="acts"><a class="btn y" data-wa="Hello, I want the free trial of Personal Finance Manager." href="https://wa.me/919408840971"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Free trial</a><a class="btn o" href="blog/personal-finance-manager-money-app.html">Read its story</a></div>
-</article></div>
-<p class="note" style="margin-top:14px">App screens: the real apps with made-up demo data.</p>
+<section class="band soft"><div class="wrap">
+<div class="sec-head"><div><span class="kick">Our apps</span><h2>Pick the app for your work</h2></div><a class="btn o" href="apps.html">All app details</a></div>
+<div class="grid3"><article class="card acard" style="--c:var(--re)"><div class="top"><img class="shot" src="assets/screen-re.jpg" alt="R.E ERP screen" width="964" height="556" loading="lazy"></div>
+<div class="body"><div class="nm"><img src="assets/icon-re.png" alt="" width="46" height="46"><div><h3>R.E ERP</h3><span class="mut small">GST billing for shops and traders</span></div></div>
+<ul class="chk" style="margin:6px 0 4px"><li>GST sale and service bills with a UPI pay QR, on A4, A5 or a receipt roll</li><li>Quotations, purchase orders and sales returns</li><li>Stock with godowns, transfers and stock count</li><li>Udhaar (credit) and payments due, customer by customer</li></ul>
+<p class="from">from <b>₹499</b> a month</p>
+<div class="btns"><a class="btn y" href="contact.html?app=R.E+ERP&need=Free+trial">Free trial</a><a class="btn o" href="apps.html#re">Details</a></div></div></article><article class="card acard" style="--c:var(--mk)"><div class="top"><img class="shot" src="assets/screen-mk.jpg" alt="M.K Factory Edition ERP screen" width="964" height="556" loading="lazy"></div>
+<div class="body"><div class="nm"><img src="assets/icon-mk.png" alt="" width="46" height="46"><div><h3>M.K Factory Edition ERP</h3><span class="mut small">ERP for factories: sales to payroll</span></div></div>
+<ul class="chk" style="margin:6px 0 4px"><li>Sales, GST invoices and purchase</li><li>Stores and stock, with branches and warehouses when you need them</li><li>Production and quality checks with Certificates of Analysis (COA)</li><li>HR, attendance and hiring, with resumes read into profiles</li></ul>
+<p class="from">from <b>₹799</b> a month</p>
+<div class="btns"><a class="btn y" href="contact.html?app=M.K+Factory+Edition+ERP&need=Free+trial">Free trial</a><a class="btn o" href="apps.html#mk">Details</a></div></div></article><article class="card acard" style="--c:var(--hr)"><div class="top"><img class="shot" src="assets/screen-hr.jpg" alt="Bhagirath HR &amp; Payroll screen" width="964" height="556" loading="lazy"></div>
+<div class="body"><div class="nm"><img src="assets/icon-hr.png" alt="" width="46" height="46"><div><h3>Bhagirath HR &amp; Payroll</h3><span class="mut small">HR and payroll for any company</span></div></div>
+<ul class="chk" style="margin:6px 0 4px"><li>Employees, attendance, punch log, leave and holidays</li><li>Hiring: upload resumes, read them into profiles by department</li><li>Payroll runs with a payroll date, and payslips</li><li>Salary structures, CTC, revisions and appraisal letters</li></ul>
+<p class="from">from <b>₹599</b> a month</p>
+<div class="btns"><a class="btn y" href="contact.html?app=Bhagirath+HR+%26+Payroll&need=Free+trial">Free trial</a><a class="btn o" href="apps.html#hr">Details</a></div></div></article><article class="card acard" style="--c:var(--bh)"><div class="top"><img class="shot" src="assets/screen-bh.jpg" alt="Bhagirath Auto Electric screen" width="964" height="556" loading="lazy"></div>
+<div class="body"><div class="nm"><img src="assets/icon-bh.png" alt="" width="46" height="46"><div><h3>Bhagirath Auto Electric</h3><span class="mut small">Workshop software for auto electricians and garages</span></div></div>
+<ul class="chk" style="margin:6px 0 4px"><li>Job cards with one-tap complaints, and estimates</li><li>GST bills in 10 layouts with a UPI pay QR</li><li>Customers and vehicles, with the full history of each vehicle</li><li>Stock and services, purchases and stock count</li></ul>
+<p class="from">from <b>₹399</b> a month</p>
+<div class="btns"><a class="btn y" href="contact.html?app=Bhagirath+Auto+Electric&need=Free+trial">Free trial</a><a class="btn o" href="apps.html#bh">Details</a></div></div></article><article class="card acard" style="--c:var(--pfm)"><div class="top"><img class="shot" src="assets/screen-pfm.jpg" alt="Personal Finance Manager screen" width="964" height="556" loading="lazy"></div>
+<div class="body"><div class="nm"><img src="assets/icon-pfm.png" alt="" width="46" height="46"><div><h3>Personal Finance Manager</h3><span class="mut small">Money manager for you and your family</span></div></div>
+<ul class="chk" style="margin:6px 0 4px"><li>Income, expenses and transfers between your accounts</li><li>Banks, cards, wallets and cash, each with a statement</li><li>Read a bank statement PDF into entries</li><li>Budgets, bills and subscriptions</li></ul>
+<p class="from">from <b>₹99</b> a month</p>
+<div class="btns"><a class="btn y" href="contact.html?app=Personal+Finance+Manager&need=Free+trial">Free trial</a><a class="btn o" href="apps.html#pfm">Details</a></div></div></article></div>
+<p class="note" style="margin-top:16px">App screens: the real apps with made-up demo data.</p>
 </div></section>
-
-<section class="band alt" id="prices"><div class="wrap">
-<h2>Plans and prices</h2>
-<p class="mut">Price per computer. Every app is free for 15 days first.</p>
-<div class="ptab"><table><thead><tr><th>App</th><th>Monthly</th><th>Yearly</th><th>Lifetime</th></tr></thead><tbody><tr><td><span class="pn"><img src="assets/icon-re.png" alt="" width="34" height="34">R.E ERP</span></td><td>₹499</td><td>₹4,999</td><td>₹14,999</td></tr><tr><td><span class="pn"><img src="assets/icon-mk.png" alt="" width="34" height="34">M.K Factory Edition ERP</span></td><td>₹799</td><td>₹7,999</td><td>₹24,999</td></tr><tr><td><span class="pn"><img src="assets/icon-hr.png" alt="" width="34" height="34">Bhagirath HR &amp; Payroll</span></td><td>₹599</td><td>₹5,999</td><td>₹17,999</td></tr><tr><td><span class="pn"><img src="assets/icon-bh.png" alt="" width="34" height="34">Bhagirath Auto Electric</span></td><td>₹399</td><td>₹3,999</td><td>₹11,999</td></tr><tr><td><span class="pn"><img src="assets/icon-pfm.png" alt="" width="34" height="34">Personal Finance Manager</span></td><td>₹99</td><td>₹999</td><td>₹2,499</td></tr></tbody></table></div>
-<p class="mut small" style="margin-top:12px">Need more than one computer or a special plan? <a data-wa="Hello, I need a price for more than one computer." href="https://wa.me/919408840971">Ask us on WhatsApp</a>.</p>
+<section class="band"><div class="wrap">
+<div class="center" style="margin-bottom:34px"><span class="kick">How it works</span><h2>Start in four easy steps</h2></div>
+<div class="steps"><div class="card"><b>Send us a message</b><p>Tell us your business and which app you need, from the Contact page or by phone.</p></div><div class="card"><b>Install on your Windows PC</b><p>We send the installer. Use the app free for 15 days.</p></div><div class="card"><b>Send your Device ID</b><p>The app shows it on the licence screen. Choose monthly, yearly or lifetime.</p></div><div class="card"><b>Get your key</b><p>We make a key for your computer. Paste it and carry on with the same data.</p></div></div>
 </div></section>
-
-<section class="band" id="start"><div class="wrap">
-<h2>How to start</h2>
-<div class="steps">
-<div><b>Message us on WhatsApp</b><span class="mut">Tell us your business and which app you need. We send the installer.</span></div>
-<div><b>Install it on your Windows PC</b><span class="mut">Windows 10 or 11. Try it free for 15 days.</span></div>
-<div><b>Send your Device ID</b><span class="mut">The app shows it on the licence screen. Choose monthly, yearly or lifetime.</span></div>
-<div><b>Get your key</b><span class="mut">We make a key for your computer. Paste it, and keep working with the same data.</span></div>
-</div>
+<section class="band soft"><div class="wrap">
+<div class="sec-head"><div><span class="kick">From our blog</span><h2>App stories</h2><p class="lead">A day with each app: the uses and the benefits.</p></div><a class="btn o" href="blog/index.html">All stories</a></div>
+<div class="posts"><a class="card post" href="blog/re-erp-electrical-shop-billing.html" style="--c:var(--re)"><div class="pimg"><img src="assets/screen-re.jpg" alt="" width="964" height="556" loading="lazy"></div>
+<div class="pb"><span class="tagl"><img src="assets/icon-re.png" alt="" width="24" height="24">R.E ERP</span><b>From a bill notebook to GST bills in seconds</b><span class="mut">A day at an electrical shop with R.E ERP</span></div></a><a class="card post" href="blog/mk-factory-edition-erp-for-factories.html" style="--c:var(--mk)"><div class="pimg"><img src="assets/screen-mk.jpg" alt="" width="964" height="556" loading="lazy"></div>
+<div class="pb"><span class="tagl"><img src="assets/icon-mk.png" alt="" width="24" height="24">M.K Factory Edition ERP</span><b>One factory, one software: from order to payslip</b><span class="mut">How a manufacturing unit runs on M.K Factory Edition ERP</span></div></a><a class="card post" href="blog/bhagirath-hr-payroll-software.html" style="--c:var(--hr)"><div class="pimg"><img src="assets/screen-hr.jpg" alt="" width="964" height="556" loading="lazy"></div>
+<div class="pb"><span class="tagl"><img src="assets/icon-hr.png" alt="" width="24" height="24">Bhagirath HR &amp; Payroll</span><b>HR and payroll without the Excel headache</b><span class="mut">A month in the life of an HR desk with Bhagirath HR &amp; Payroll</span></div></a></div>
 </div></section>
-
-<section class="band alt" id="blog"><div class="wrap">
-<h2>App stories</h2>
-<p class="mut">One story for each app: a typical day, the uses and the benefits. The businesses in the stories are made-up examples.</p>
-<div class="sts"><a class="st" href="blog/re-erp-electrical-shop-billing.html" style="--c:var(--re)"><img class="ico" src="assets/icon-re.png" alt="" width="56" height="56"><span><b>From a bill notebook to GST bills in seconds</b><span class="mut">A day at an electrical shop with R.E ERP</span></span></a><a class="st" href="blog/mk-factory-edition-erp-for-factories.html" style="--c:var(--mk)"><img class="ico" src="assets/icon-mk.png" alt="" width="56" height="56"><span><b>One factory, one software: from order to payslip</b><span class="mut">How a manufacturing unit runs on M.K Factory Edition ERP</span></span></a><a class="st" href="blog/bhagirath-hr-payroll-software.html" style="--c:var(--hr)"><img class="ico" src="assets/icon-hr.png" alt="" width="56" height="56"><span><b>HR and payroll without the Excel headache</b><span class="mut">A month in the life of an HR desk with Bhagirath HR &amp; Payroll</span></span></a><a class="st" href="blog/bhagirath-auto-electric-garage-software.html" style="--c:var(--bh)"><img class="ico" src="assets/icon-bh.png" alt="" width="56" height="56"><span><b>From job card to paid bill at a busy workshop</b><span class="mut">How an auto-electric garage works with Bhagirath Auto Electric</span></span></a><a class="st" href="blog/personal-finance-manager-money-app.html" style="--c:var(--pfm)"><img class="ico" src="assets/icon-pfm.png" alt="" width="56" height="56"><span><b>Where did the salary go? A family money story</b><span class="mut">Taking charge of money at home with Personal Finance Manager</span></span></a></div>
-<p style="margin-top:18px"><a class="btn o" href="blog/index.html">Open the blog</a></p>
+<section class="band"><div class="wrap" style="max-width:900px">
+<div class="center" style="margin-bottom:28px"><span class="kick">Questions</span><h2>Good to know</h2></div>
+<details><summary>Do the apps need internet?</summary><p>No. Billing, payroll and records work without internet. Internet is used only for online updates, for a backup copy in your Google Drive folder and for sending bills to customers.</p></details><details><summary>Where is my data kept?</summary><p>On your own computer. The apps make a backup every day and when they close, and can also keep a copy in your Google Drive folder. Nothing is stored on our servers.</p></details><details><summary>Which computer do I need?</summary><p>A Windows 10 or Windows 11 PC or laptop.</p></details><details><summary>How does the free trial work?</summary><p>Send us a message from the Contact page. We send the installer; you use the app free for 15 days. When you buy, we make a key for your computer and you carry on with the same data.</p></details><details><summary>Is the price per computer?</summary><p>Yes. Each key is made for one computer. For two or more computers, ask us for a price from the Contact page.</p></details><details><summary>How do updates work?</summary><p>When a new version is ready, the app tells you and installs it with one click. Your data stays as it is, and a backup is made first.</p></details><details><summary>How do I pay?</summary><p>Tell us the app and plan from the Contact page or by phone. We share the payment details and send your key after the payment.</p></details><details><summary>I am changing my computer. What happens?</summary><p>Install the app on the new computer and send us the new Device ID. Bring your data across with the backup file.</p></details>
 </div></section>
-
-<section class="band" id="faq"><div class="wrap" style="max-width:900px">
-<h2>Questions</h2>
-<details><summary>Do the apps need internet?</summary><p>No. Billing, payroll and records work without internet. Internet is used only for online updates, for a backup copy in your Google Drive folder and for sending bills on WhatsApp.</p></details><details><summary>Where is my data kept?</summary><p>On your own computer. The apps make a backup every day and when they close, and can also keep a copy in your Google Drive folder. Nothing is stored on our servers.</p></details><details><summary>Which computer do I need?</summary><p>A Windows 10 or Windows 11 PC or laptop.</p></details><details><summary>How does the free trial work?</summary><p>Message us on WhatsApp. We send the installer; you use the app free for 15 days. When you buy, we make a key for your computer and you carry on with the same data.</p></details><details><summary>Is the price per computer?</summary><p>Yes. Each key is made for one computer. For two or more computers, ask us for a price on WhatsApp.</p></details><details><summary>How do updates work?</summary><p>When a new version is ready, the app tells you and installs it with one click. Your data stays as it is, and a backup is made first.</p></details><details><summary>How do I pay?</summary><p>Tell us the app and plan on WhatsApp. We share the payment details and send your key after the payment.</p></details><details><summary>I am changing my computer. What happens?</summary><p>Install the app on the new computer and send us the new Device ID on WhatsApp. Bring your data across with the backup file.</p></details>
-</div></section>
-
-<section class="band alt" id="contact"><div class="wrap contact">
-<div>
-<h2>Ask for a free trial or a price</h2>
-<p class="mut">Fill in what you like. The button opens WhatsApp with your message ready; press Send there.</p>
-<p style="font-size:22px;font-weight:800;margin:18px 0 4px">WhatsApp 94088 40971</p>
-<p class="mut">Bhagirath Digital System · Mandip Karena</p>
-<p class="small mut" style="margin-top:18px">Your message:</p>
-<pre id="enq-pv">Hello Bhagirath Digital System,</pre>
-</div>
-<form id="enq" novalidate>
-<label>Your name<input id="q-name" autocomplete="name"></label>
-<label>Mobile<input id="q-mob" inputmode="tel" autocomplete="tel"></label>
-<label>Business name<input id="q-biz" autocomplete="organization"></label>
-<label>City<input id="q-city" autocomplete="address-level2"></label>
-<label>App<select id="q-app"><option value="">Not sure yet</option><option value="R.E ERP">R.E ERP</option><option value="M.K Factory Edition ERP">M.K Factory Edition ERP</option><option value="Bhagirath HR &amp; Payroll">Bhagirath HR &amp; Payroll</option><option value="Bhagirath Auto Electric">Bhagirath Auto Electric</option><option value="Personal Finance Manager">Personal Finance Manager</option></select></label>
-<label>Plan<select id="q-plan"><option value="">Free trial first</option><option>Monthly</option><option>Yearly</option><option>Lifetime</option><option>More than one computer</option></select></label>
-<label class="full">Message<textarea id="q-msg" placeholder="What do you want the software to do for you?"></textarea></label>
-<div class="full"><button class="btn y" type="submit" style="width:100%;justify-content:center"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Send on WhatsApp</button><a id="enq-go" href="https://wa.me/919408840971" hidden>WhatsApp</a></div>
-</form>
-</div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><div class="ctab">
+<div><h2>Try any app free for 15 days</h2><p>Tell us about your business. We send the app and help you start.</p></div>
+<div class="btns"><a class="btn y" href="contact.html?need=Free+trial">Start your free trial</a><a class="btn w" href="prices.html">See prices</a></div>
+</div></div></section>
 <footer class="foot"><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="index.html" style="display:flex;padding:0"><img src="assets/bds-icon-128.png" alt="" width="38" height="38"><span>Bhagirath Digital System<small>Software by Mandip Karena</small></span></a>
-<p class="mut" style="margin-top:12px">Windows software for Indian shops, factories, workshops, offices and homes.</p></div>
-<div><h4>Apps</h4><a href="blog/re-erp-electrical-shop-billing.html">R.E ERP</a><a href="blog/mk-factory-edition-erp-for-factories.html">M.K Factory Edition ERP</a><a href="blog/bhagirath-hr-payroll-software.html">Bhagirath HR &amp; Payroll</a><a href="blog/bhagirath-auto-electric-garage-software.html">Bhagirath Auto Electric</a><a href="blog/personal-finance-manager-money-app.html">Personal Finance Manager</a></div>
-<div><h4>Website</h4><a href="index.html#prices">Prices</a><a href="index.html#start">How to start</a><a href="blog/index.html">Blog: app stories</a><a href="index.html#faq">Questions</a><a href="index.html#contact">Contact</a></div>
-<div><h4>Talk to us</h4><a data-wa="Hello Bhagirath Digital System," href="https://wa.me/919408840971">WhatsApp 94088 40971</a><p class="mut small" style="margin-top:8px">Message us any day. We reply on WhatsApp.</p></div>
+<div><a class="brand" href="index.html"><img src="assets/bds-icon-128.png" alt="" width="40" height="40"><span>Bhagirath Digital System<small>Software by Mandip Karena</small></span></a>
+<p style="margin-top:14px;max-width:24em">Windows software for Indian shops, factories, workshops, offices and homes. Works without internet; your data stays on your computer.</p></div>
+<div><h4>Apps</h4><a href="apps.html#re">R.E ERP</a><a href="apps.html#mk">M.K Factory Edition ERP</a><a href="apps.html#hr">Bhagirath HR &amp; Payroll</a><a href="apps.html#bh">Bhagirath Auto Electric</a><a href="apps.html#pfm">Personal Finance Manager</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="prices.html">Prices</a><a href="blog/index.html">Blog</a><a href="contact.html">Contact</a></div>
+<div><h4>Contact</h4><a href="tel:+919408840971">Phone 94088 40971</a><a href="contact.html">Send us a message</a><a href="contact.html?need=Free+trial">Ask for a free trial</a></div>
 </div>
-<div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<p class="note" style="margin-top:14px">© <span data-year>2026</span> Bhagirath Digital System · by Mandip Karena · App screens show real apps with made-up demo data.</p>
+<div class="bottom"><span>© <span data-year>2026</span> Bhagirath Digital System · by Mandip Karena</span><span class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+<p style="font-size:13px;margin:12px 0 0;color:#93a3c4">App screens show the real apps with made-up demo data.</p>
 </div></footer>
-<a class="btn y wa-float" data-wa="Hello, I want to know more about your software." href="https://wa.me/919408840971" aria-label="WhatsApp us"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.3 2.6 2.4 4.8 5 5.2l1.2-1.3 2 .9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>WhatsApp</span></a>
 <script src="assets/site.js"></script>
 </body></html>

@@ -1,33 +1,49 @@
-/* Bhagirath Digital System website: menu button, year, WhatsApp enquiry link (no server needed) */
+/* Bhagirath Digital System website v2: menu button, year, contact form that emails the owner (FormSubmit, no server needed) */
 {
-  const WA = '919408840971';
+  const MAIL_TO = 'karenamandip07@gmail.com';   // contact form messages arrive here
   const mb = document.getElementById('mb'), menu = document.querySelector('nav.menu');
   if (mb && menu) mb.addEventListener('click', () => { const o = menu.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); });
-  if (menu) menu.addEventListener('click', (e) => { if (e.target.closest('a')) menu.classList.remove('open'); });
   document.querySelectorAll('[data-year]').forEach((x) => { x.textContent = String(new Date().getFullYear()); });
 
-  // every [data-wa] link gets a WhatsApp link with its text filled in
-  document.querySelectorAll('a[data-wa]').forEach((a) => { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
-
-  // enquiry form → a ready WhatsApp message (the visitor presses Send in WhatsApp)
-  const f = document.getElementById('enq'), go = document.getElementById('enq-go');
-  if (f && go) {
-    const val = (id) => (document.getElementById(id).value || '').trim();
-    const build = () => {
-      const lines = ['Hello Bhagirath Digital System,'];
-      const app = val('q-app'), plan = val('q-plan');
-      lines.push('I am interested in: ' + (app || 'your apps') + (plan ? ' (' + plan + ')' : ''));
-      if (val('q-name')) lines.push('Name: ' + val('q-name'));
-      if (val('q-biz')) lines.push('Business: ' + val('q-biz'));
-      if (val('q-city')) lines.push('City: ' + val('q-city'));
-      if (val('q-mob')) lines.push('Mobile: ' + val('q-mob'));
-      if (val('q-msg')) lines.push('Message: ' + val('q-msg'));
-      return lines.join('\n');
-    };
-    const upd = () => { const t = build(); go.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t); const pv = document.getElementById('enq-pv'); if (pv) pv.textContent = t; };
-    f.addEventListener('input', upd); f.addEventListener('change', upd);
-    f.addEventListener('submit', (e) => { e.preventDefault(); upd(); go.click(); });
-    const p = new URLSearchParams(location.search).get('app'); if (p) { const s = document.getElementById('q-app'); [...s.options].forEach((o) => { if (o.value === p) s.value = p; }); }
-    upd(); go.target = '_blank'; go.rel = 'noopener';
+  const f = document.getElementById('cform');
+  if (f) {
+    const $ = (id) => document.getElementById(id);
+    // "Free trial" and "Ask for a price" buttons open this page with the app and the need already chosen
+    try {
+      const q = new URLSearchParams(location.search);
+      const pick = (sel, v) => { if (!v) return; [...sel.options].forEach((o) => { if (o.value === v) sel.value = v; }); };
+      pick($('c-app'), q.get('app')); pick($('c-need'), q.get('need'));
+    } catch (e) { /* no query */ }
+    const msg = $('c-status'), btn = $('c-send');
+    const again = $('c-again'); if (again) again.addEventListener('click', () => { $('c-done').hidden = true; f.hidden = false; msg.hidden = true; $('c-name').focus(); });
+    const show = (t, ok) => { msg.textContent = t; msg.className = ok ? 'st ok' : 'st bad'; msg.hidden = false; };
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const v = (id) => ($(id).value || '').trim();
+      if (!v('c-name')) { show('Please write your name.', false); $('c-name').focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('c-email')) && v('c-phone').replace(/\D/g, '').length < 10) { show('Please give your email or a 10-digit mobile number, so we can reply.', false); $('c-email').focus(); return; }
+      if (!v('c-msg') && !v('c-app')) { show('Please choose an app or write a message.', false); $('c-msg').focus(); return; }
+      if (v('c-hp')) return;   // filled only by spam robots
+      btn.disabled = true; btn.textContent = 'Sending…'; msg.hidden = true;
+      const data = {
+        Name: v('c-name'), Email: v('c-email'), Mobile: v('c-phone'), Business: v('c-biz'), City: v('c-city'),
+        App: v('c-app') || 'Not sure yet', 'Looking for': v('c-need'), Message: v('c-msg'),
+        _subject: 'Website enquiry: ' + (v('c-app') || 'Bhagirath Digital System') + ' - ' + v('c-name'),
+        _template: 'table', _captcha: 'false'
+      };
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('c-email'))) data._replyto = v('c-email');
+      try {
+        const r = await fetch('https://formsubmit.co/ajax/' + MAIL_TO, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+        const j = await r.json().catch(() => ({}));
+        if (r.ok && String(j.success) === 'true') {
+          f.reset(); f.hidden = true; $('c-done').hidden = false; $('c-done').scrollIntoView({ block: 'center' });
+        } else {
+          show((j && j.message ? j.message + ' ' : '') + 'Your message was not sent. Please try again, or call us on 94088 40971.', false);
+        }
+      } catch (err) {
+        show('Your message could not be sent (no internet?). Please try again, or call us on 94088 40971.', false);
+      }
+      btn.disabled = false; btn.textContent = 'Send message';
+    });
   }
 }
