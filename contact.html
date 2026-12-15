@@ -26,7 +26,7 @@
 <div class="row"><div class="fi"><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></div><div><b>Your details are safe</b><span class="mut">We use them only to reply to you.</span></div></div>
 </div>
 <div class="card" style="position:relative">
-<form id="cform" novalidate>
+<form id="cform" name="contact" method="POST" action="/contact.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
 <div class="full"><h2 style="font-size:28px;margin:0">Send us a message</h2><p class="mut" style="margin:4px 0 0">Fields with <span class="req">*</span> are needed. Give your email or mobile so we can reply.</p></div>
 <label><span class="lb">Your name <span class="req">*</span></span><input id="c-name" name="name" autocomplete="name" required></label>
 <label>Email<input id="c-email" name="email" type="email" autocomplete="email" inputmode="email"></label>
@@ -36,7 +36,7 @@
 <label>App<select id="c-app" name="app"><option value="">Not sure yet</option><option value="R.E ERP">R.E ERP</option><option value="M.K Factory Edition ERP">M.K Factory Edition ERP</option><option value="Bhagirath HR &amp; Payroll">Bhagirath HR &amp; Payroll</option><option value="Bhagirath Auto Electric">Bhagirath Auto Electric</option><option value="Personal Finance Manager">Personal Finance Manager</option></select></label>
 <label class="full">I am looking for<select id="c-need" name="need"><option>Free trial</option><option>Monthly plan</option><option>Yearly plan</option><option>Lifetime plan</option><option>Price for more computers</option><option>A demo</option><option>Help with my app</option><option>Something else</option></select></label>
 <label class="full">Message<textarea id="c-msg" name="message" placeholder="Tell us about your business and what you need."></textarea></label>
-<label class="hp" aria-hidden="true">Leave empty<input id="c-hp" tabindex="-1" autocomplete="off"></label>
+<label class="hp" aria-hidden="true">Leave empty<input id="c-hp" name="bot-field" tabindex="-1" autocomplete="off"></label>
 <p id="c-status" class="st full" role="status" hidden></p>
 <div class="full"><button id="c-send" class="btn y" type="submit" style="width:100%">Send message</button></div>
 </form>

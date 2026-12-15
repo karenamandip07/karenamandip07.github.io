@@ -1,6 +1,8 @@
-/* Bhagirath Digital System website v2: menu button, year, contact form that emails the owner (FormSubmit, no server needed) */
+/* Bhagirath Digital System website v2.1: menu button, year, contact form (Netlify Forms: messages are kept in the
+   Netlify project and emailed to the owner by a Netlify form notification; no email address in this file) */
 {
-  const MAIL_TO = 'karenamandip07@gmail.com';   // contact form messages arrive here
+  // One address only: the GitHub Pages copy sends visitors to the Netlify site, where the contact form works
+  if (/\.github\.io$/.test(location.hostname)) location.replace('https://bhagirath-digital-system.netlify.app' + location.pathname + location.search + location.hash);
   const mb = document.getElementById('mb'), menu = document.querySelector('nav.menu');
   if (mb && menu) mb.addEventListener('click', () => { const o = menu.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); });
   document.querySelectorAll('[data-year]').forEach((x) => { x.textContent = String(new Date().getFullYear()); });
@@ -25,24 +27,24 @@
       if (!v('c-msg') && !v('c-app')) { show('Please choose an app or write a message.', false); $('c-msg').focus(); return; }
       if (v('c-hp')) return;   // filled only by spam robots
       btn.disabled = true; btn.textContent = 'Sending…'; msg.hidden = true;
-      const data = {
-        Name: v('c-name'), Email: v('c-email'), Mobile: v('c-phone'), Business: v('c-biz'), City: v('c-city'),
-        App: v('c-app') || 'Not sure yet', 'Looking for': v('c-need'), Message: v('c-msg'),
-        _subject: 'Website enquiry: ' + (v('c-app') || 'Bhagirath Digital System') + ' - ' + v('c-name'),
-        _template: 'table', _captcha: 'false'
-      };
-      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('c-email'))) data._replyto = v('c-email');
+      const fd = new FormData(f);
+      fd.set('form-name', 'contact');
+      fd.set('app', v('c-app') || 'Not sure yet');
+      fd.set('subject', 'Website enquiry: ' + (v('c-app') || 'Bhagirath Digital System') + ' - ' + v('c-need') + ' - ' + v('c-name'));
+      const ac = new AbortController(), timer = setTimeout(() => ac.abort(), 20000);   // never wait more than 20 seconds
       try {
-        const r = await fetch('https://formsubmit.co/ajax/' + MAIL_TO, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-        const j = await r.json().catch(() => ({}));
-        if (r.ok && String(j.success) === 'true') {
+        const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fd).toString(), signal: ac.signal });
+        if (r.ok) {
           f.reset(); f.hidden = true; $('c-done').hidden = false; $('c-done').scrollIntoView({ block: 'center' });
         } else {
-          show((j && j.message ? j.message + ' ' : '') + 'Your message was not sent. Please try again, or call us on 94088 40971.', false);
+          show('Sorry, your message was not sent (error ' + r.status + '). Please try again in a minute, or call us on 94088 40971.', false);
         }
       } catch (err) {
-        show('Your message could not be sent (no internet?). Please try again, or call us on 94088 40971.', false);
+        show(err && err.name === 'AbortError'
+          ? 'Sending is taking too long. Please check your internet and try again, or call us on 94088 40971.'
+          : 'Your message could not be sent (no internet?). Please try again, or call us on 94088 40971.', false);
       }
+      clearTimeout(timer);
       btn.disabled = false; btn.textContent = 'Send message';
     });
   }
